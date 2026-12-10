@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packdiff"
+version = "0.1.0"
+description = "Deterministic Godot .pck (GDPC) & .zip game asset rebuilder plus block-level & entry-level PKDF binary delta patcher"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "DeadFromInside"}]
+keywords = ["godot", "pck", "gdpc", "game-dev", "patch", "delta", "reproducible-builds", "assets"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Games/Entertainment",
+]
+dependencies = []
+
+[project.scripts]
+packdiff = "packdiff.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["packdiff*"]
