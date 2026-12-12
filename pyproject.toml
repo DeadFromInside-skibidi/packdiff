@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "packdiff"
-version = "0.1.0"
+version = "0.2.0"
 description = "Deterministic Godot .pck (GDPC) & .zip game asset rebuilder plus block-level & entry-level PKDF binary delta patcher"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -28,6 +28,7 @@ dependencies = []
 
 [project.scripts]
 packdiff = "packdiff.__main__:main"
+packdiff-gui = "packdiff.gui:launch_gui"
 
 [tool.setuptools.packages.find]
 include = ["packdiff*"]
